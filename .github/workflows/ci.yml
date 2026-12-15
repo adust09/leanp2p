@@ -46,6 +46,11 @@ jobs:
       - name: Run lake build
         run: lake build
 
+      - name: Verify negotiation boundary proofs and scenarios
+        run: |
+          lake --wfail build Tests.NegotiateBoundary
+          lake env lean --run scripts/verify-negotiation-boundary.lean
+
       - name: Run lake test
         run: lake test
 

@@ -1,6 +1,7 @@
 import Libp2p.Negotiate.Constants
 import Libp2p.Negotiate.Message
 import Libp2p.Negotiate.Step
+import Libp2p.Negotiate.Boundary
 import Libp2p.Negotiate.Upgrade
 
 /-!

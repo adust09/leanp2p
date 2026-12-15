@@ -34,6 +34,7 @@ import Tests.Tls
 import Tests.Rlp
 import Tests.Enr
 import Tests.Negotiate
+import Tests.NegotiateBoundary
 import Tests.Upgrade
 import Tests.Host
 import Tests.Protocols
@@ -99,6 +100,7 @@ def main : IO UInt32 := do
   Tests.Rlp.run r
   Tests.Enr.run r
   Tests.Negotiate.run r
+  Tests.NegotiateBoundary.runTests r
   Tests.Upgrade.run r
   Tests.Host.run r
   Tests.Protocols.run r
